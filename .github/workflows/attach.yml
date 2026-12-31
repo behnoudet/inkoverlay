@@ -1,0 +1,13 @@
+name: attach-release-asset
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: base64 -d InkOverlay.exe.b64 > InkOverlay.exe
+      - run: gh release upload v1.0.1 InkOverlay.exe --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}
