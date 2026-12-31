@@ -10,7 +10,7 @@
 بدون نصب، با یک فایل سبک حدود ۸۰۰ کیلوبایتی.
 
 [![دانلود نسخهٔ ویندوز](https://img.shields.io/badge/Download-InkOverlay.exe-6366f1?style=for-the-badge&logo=windows)](https://github.com/behnoudet/inkoverlay/releases/latest)
-[![نسخه](https://img.shields.io/badge/version-1.0.1-7c5cff?style=for-the-badge)](https://github.com/behnoudet/inkoverlay/releases/latest)
+[![نسخه](https://img.shields.io/badge/version-1.0.2-7c5cff?style=for-the-badge)](https://github.com/behnoudet/inkoverlay/releases/latest)
 [![Rust](https://img.shields.io/badge/Rust-Win32_%2B_Direct2D-DEA584?style=for-the-badge&logo=rust)](https://www.rust-lang.org)
 
 </div>
