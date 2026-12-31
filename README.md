@@ -10,7 +10,7 @@
 بدون نصب، با یک فایل سبک حدود ۸۰۰ کیلوبایتی.
 
 [![دانلود نسخهٔ ویندوز](https://img.shields.io/badge/Download-InkOverlay.exe-6366f1?style=for-the-badge&logo=windows)](https://github.com/behnoudet/inkoverlay/releases/latest)
-[![نسخه](https://img.shields.io/badge/version-1.0.0-7c5cff?style=for-the-badge)](https://github.com/behnoudet/inkoverlay/releases/latest)
+[![نسخه](https://img.shields.io/badge/version-1.0.1-7c5cff?style=for-the-badge)](https://github.com/behnoudet/inkoverlay/releases/latest)
 [![Rust](https://img.shields.io/badge/Rust-Win32_%2B_Direct2D-DEA584?style=for-the-badge&logo=rust)](https://www.rust-lang.org)
 
 </div>
@@ -58,8 +58,9 @@
 
 ## 🚀 چطور استفاده کنم؟
 
-۱. از بخش [Releases](https://github.com/behnoudet/inkoverlay/releases/latest)
-فایل `InkOverlay.exe` را دانلود و اجرا کن؛ نصب لازم نیست.
+۱. از بخش [Releases](https://github.com/behnoudet/inkoverlay/releases/latest) یکی را دانلود کن:
+   - **`InkOverlay-Setup.exe`** (پیشنهادی) — نصب‌کننده؛ بدون نیاز به دسترسی ادمین نصب می‌شود، میانبر منوی استارت می‌سازد و از لیست برنامه‌های ویندوز قابل حذف است.
+   - **`InkOverlay.exe`** — نسخهٔ پرتابل؛ بدون نصب، فقط اجرا کن.
 ۲. نوار ابزار بالای صفحه می‌آید و حالت رسم از همان اول روشن است؛ قلم را بردار و
 روی هر برنامه‌ای بنویس.
 ۳. برای کار عادی با برنامه‌ها روی آیکن موس بزن؛ نوشته‌ها می‌مانند و کلیک‌ها عبور
@@ -99,7 +100,8 @@
 ## ❓ پرسش‌های پرتکرار
 
 **نصب لازم دارد؟**
-نه، یک فایل اجرایی است؛ دانلود و اجرا کن.
+هر دو حالت هست: نصب‌کننده (`InkOverlay-Setup.exe`) یا نسخهٔ پرتابل
+(`InkOverlay.exe`) که بدون نصب اجرا می‌شود.
 
 **روی همهٔ برنامه‌ها می‌نویسد؟**
 بله، بوم شفاف تمام‌صفحه روی همهٔ پنجره‌ها می‌نشیند و در حالت موس کلیک‌ها به
@@ -143,8 +145,9 @@ text and numbers render cleanly out of the box. Undo/redo, PNG screenshot saving
 global hotkeys (`Ctrl+Alt+D/H/S`), tray + taskbar presence.
 
 Built directly on Win32 + Direct2D/DirectWrite — no UI framework, no WebView.
-The release binary is about 800 KB and needs no installation:
-[download InkOverlay.exe](https://github.com/behnoudet/inkoverlay/releases/latest).
+Download from [Releases](https://github.com/behnoudet/inkoverlay/releases/latest):
+**InkOverlay-Setup.exe** (recommended, per-user installer, no admin needed) or
+**InkOverlay.exe** (portable, no installation).
 
 ## مجوز و اعتبارها / License & credits
 
